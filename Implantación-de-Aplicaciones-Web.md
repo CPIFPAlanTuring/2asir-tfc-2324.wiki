@@ -29,3 +29,4 @@ Utilizar PHP para conectarse y realizar consultas a bases de datos MySQL o Maria
 La aplicación debe seguir prácticas seguras para prevenir inyecciones SQL.
 
 
+
