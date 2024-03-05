@@ -1,6 +1,8 @@
 # Especificaciones para el Módulo de Administración de Sistemas Gestores de Bases de Datos
 **Docente: Alicia Vega Moreno**
 
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar al menos uno de los requisitos detallados a continuación.
+
 ## **Requisitos**
 ### 1. Instalación y Configuración del Motor de BD:
 Elección del SGBD:
