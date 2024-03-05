@@ -1,9 +1,9 @@
 # Especificaciones para el Módulo de Implantación de Aplicaciones Web
 **Docente: Alicia Vega Moreno**
 
-## **Requisitos**
-Desarrollar alguno de los siguientes puntos.
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar al menos uno de los requisitos detallados a continuación.
 
+## **Requisitos**
 ### 1. Servidores Web: Apache o Nginx o similar
 Configuración de Apache/Nginx:
 Establecer la configuración básica del servidor, incluyendo el archivo de configuración principal y configuraciones adicionales en archivos separados si es necesario.
