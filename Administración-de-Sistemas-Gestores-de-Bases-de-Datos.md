@@ -38,6 +38,9 @@ Establecer un sistema de copias de seguridad regulares y consistentes de la base
 Procedimientos de Restauración:
 Establecer procesos para restaurar la base de datos desde un backup en caso de fallos.
 
+### 7. Replicación de Base de Datos:
+Configurar y activar la replicación en el sistema gestor de bases de datos seleccionado, asegurando un monitoreo constante, implementación de medidas de seguridad, documentación clara y pruebas regulares de recuperación.
+
 ### Consideraciones Adicionales:
 Seguridad del SGBD:
 Incluir medidas de seguridad adicionales, como la encriptación de datos, auditoría de eventos y configuración de cortafuegos.
