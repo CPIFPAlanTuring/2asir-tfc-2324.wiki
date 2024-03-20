@@ -1,7 +1,12 @@
 # Especificaciones para el Módulo de Servicios de Red e Internet
-**Docente: Sergio Sánchez Martín**https://github.com/CPIFPAlanTuring/2asir-tfc-2324/wiki/_new
+**Docente: Sergio Sánchez Martín** https://github.com/CPIFPAlanTuring/2asir-tfc-2324/wiki/_new
 
-Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar al menos uno de los requisitos detallados a continuación.
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar, junto con el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP), al menos uno de los siguientes grupos de servicios detallados a continuación:
+
+* DNS, DHCP y servicio web.
+* DNS, DHCP, servicio web y servicio de transferencia de ficheros.
+* DNS, DHCP, servicio de correo.
+* DNS, DHCP y otros servicios.
 
 ## **Requisitos**
 ### 1. Servicio de resolución de nombres.
@@ -34,10 +39,18 @@ Comprobación de acceso en modo activo y modo pasivo.
 
 
 ### 5. Servicio de correo electrónico:
-Instalar y configurar servidores de correo electrónico (por ejemplo, Postfix, Dovecot)
+Instalar y configurar servidores de correo electrónico (por ejemplo, Postfix) como un servicio seguro.
+Crear cuentas de usuario y verificar el acceso de las mismas.
+Instalar servicios para permitir la recogida remota del correo existente en los buzones de usuario (por ejemplo, Dovecot).
+Usar clientes de correo electrónico para enviar y recibir correos.
+Utilizar firma digital y correo cifrado.
+
 
 ### 6. Servicio de audio y video:
-TODO
+Instalar y configurar servidores de distribución de audio y/o vídeo.
+Instalar y configurar el cliente para el acceso a los servidores de audio y vídeo.
+Instalar y configurar herramientas de reproducción de audio en el cliente.
+Instalar y configurar herramientas de gráficas para realizar llamadas de voz o videoconferencias.
 
 
 ### Consideraciones Adicionales:
