@@ -4,7 +4,7 @@
 Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar al menos uno de los requisitos detallados a continuación.
 
 ## **Requisitos**
-### 1. Administrar servicios de resolución de nombres, analizándolos y garantizando la seguridad del servicio.
+### 1. Servicio de resolución de nombres.
 Elección del DNS:
 Seleccionar un DNS apropiado (por ejemplo, BIND 9).
 Configurar parámetros importantes del DNS, configuraciones de red.
@@ -19,13 +19,22 @@ Preparar el servicio para asignar, identificar y verificar la configuración bá
 Ilustrar los procedimientos y pautas que intervienen en una solicitud de configuración de los parámetros de red.
 
 ### 3. Servicio web:
-TODO
+Instalar y configurar servidores web (por ejemplo, Apache).
+Activación y configuración de módulos, como monitorización del servicio.
+Crear y configurar sitios virtuales.
+Mecanismos de autenticación y control de acceso del servidor.
+Obtener e instalar certificados digitales.
+
 
 ### 4. Servicio de transferencia de archivos:
-TODO
+Instalar y configurar servidores de transferencia de archivos (por ejemplo, vsftpd o ProFTPd).
+Configurar el acceso anónimo y establecer límites en los distintos modos de acceso.
+Creación de usuarios y grupos para el acceso remoto al servidor, con clientes como FileZilla.
+Comprobación de acceso en modo activo y modo pasivo.
+
 
 ### 5. Servicio de correo electrónico:
-TODO
+Instalar y configurar servidores de correo electrónico (por ejemplo, Postfix, Dovecot)
 
 ### 6. Servicio de audio y video:
 TODO
