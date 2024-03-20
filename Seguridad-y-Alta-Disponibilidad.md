@@ -39,3 +39,8 @@ Desarrollar un proceso para monitorear continuamente la efectividad del plan y r
 
 ## Plan de Respuesta ante Incidentes:
 Elaborar un plan detallado de respuesta ante incidentes que incluya procedimientos para manejar situaciones de seguridad, notificación de incidentes y acciones correctivas.
+
+***
+
+Documentación y Reporting.
+Documentar detalladamente todos los activos, amenazas, vulnerabilidades, riesgos, herramientas, estrategias de mitigación, guias y manual para configuración, administración e implantación del plan de riesgos, así como el incidentes, teniendo especial relevancia **incluir todas la normativa que afecte al proyecto así como la relacionada con la seguridad informática que  le afecte.**
