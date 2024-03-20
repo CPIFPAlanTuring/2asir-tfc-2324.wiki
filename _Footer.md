@@ -1,4 +1,5 @@
-# Especificaciones para el Módulo de Administración de Sistemas Gestores de Bases de Datos
+# Especificaciones para el Módulo de Seguridad y Alta Disponibilidad
+
 Docente: José Antonio Pérez Alías
 
 **Objetivo:**
