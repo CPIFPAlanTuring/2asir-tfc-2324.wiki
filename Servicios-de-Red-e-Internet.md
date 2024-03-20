@@ -1,9 +1,7 @@
 # Especificaciones para el Módulo de Servicios de Red e Internet
 **Docente: Sergio Sánchez Martín** 
 
-https://github.com/CPIFPAlanTuring/2asir-tfc-2324/wiki/_new
-
-Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar, junto con el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP), al menos uno de los siguientes grupos de servicios detallados a continuación:
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de **implementar, junto con el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP), al menos uno de los siguientes grupos de servicios** detallados a continuación:
 
 * DNS, DHCP y servicio web.
 * DNS, DHCP, servicio web y servicio de transferencia de ficheros.
