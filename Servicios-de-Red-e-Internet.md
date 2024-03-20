@@ -6,7 +6,7 @@ Con el propósito de realizar el proyecto integrado, se establece la obligatorie
 
 * DNS, DHCP y servicio web.
 * DNS, DHCP, servicio web y servicio de transferencia de ficheros.
-* DNS, DHCP, servicio de correo.
+* DNS, DHCP y servicio de correo.
 * DNS, DHCP y otros servicios.
 
 ## **Especificaciones por servicio**
