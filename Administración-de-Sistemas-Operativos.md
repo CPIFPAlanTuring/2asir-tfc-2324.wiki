@@ -11,12 +11,15 @@ Se deberá implementar un sistema controlado por un sistema operativo, libre o p
 * VirtualBox
 * Hyper-V
 * Docker
+* AWS
 
 Opcionalmente:
 * Kubernetes
 * Proxmox
 * Debian
 * VMware
+* Azure
+* Google Cloud
 
 ## Requisitos funcionales
 
