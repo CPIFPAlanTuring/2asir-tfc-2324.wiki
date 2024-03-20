@@ -24,6 +24,7 @@ Realizar ajustes de seguridad.
 
 Preparar el servicio para reenviar consultas de recursos externos a otro servidor de nombres y/o para almacenar y distribuir las respuestas procedentes de otros servidores.
 
+
 ### 2. Servicios de configuración automática:
 Instalar servidores de configuración de los parámetros de red, como por ejemplo, ISC DHCP.
 
@@ -31,6 +32,7 @@ Preparar el servicio para asignar, identificar y verificar la configuración bá
 configuraciones estáticas y/o dinámicas.
 
 Ilustrar los procedimientos y pautas que intervienen en una solicitud de configuración de los parámetros de red.
+
 
 ### 3. Servicio web:
 Instalar y configurar servidores web (por ejemplo, Apache).
@@ -43,6 +45,7 @@ Establecer mecanismos de autenticación y control de acceso del servidor.
 
 Obtener e instalar certificados digitales.
 
+
 ### 4. Servicio de transferencia de archivos:
 Instalar y configurar servidores de transferencia de archivos (por ejemplo, vsftpd o ProFTPd).
 
@@ -51,6 +54,7 @@ Configurar el acceso anónimo y establecer límites en los distintos modos de ac
 Crear usuarios y grupos para el acceso remoto al servidor, con clientes como FileZilla.
 
 Comprobar el acceso en modo activo y modo pasivo.
+
 
 ### 5. Servicio de correo electrónico:
 Instalar y configurar servidores de correo electrónico (por ejemplo, Postfix) como un servicio seguro.
@@ -62,6 +66,7 @@ Instalar servicios para permitir la recogida remota del correo existente en los 
 Usar clientes de correo electrónico para enviar y recibir correos.
 
 Utilizar firma digital y correo cifrado.
+
 
 ### 6. Servicio de audio y video:
 Instalar y configurar servidores de distribución de audio y/o vídeo.
