@@ -49,7 +49,8 @@ Elaborar un plan detallado de respuesta ante incidentes que incluya procedimient
 ***
 
 
-Documentación y Reporting:
-Documentación detallada de todas las activos, vuelnerabilidades, riesgos, decisiones, herramientas, configuraciones, procedimientos, guias y manuales necesarios para su implementación. Debe** incluir todas las normas que afecten al proyecto** y las **relativas a seguridad que le afecten según el caso**.
+## Documentación y Reporting
+
+Documentación detallada de todas las activos, vuelnerabilidades, riesgos, decisiones, herramientas, configuraciones, procedimientos, guias y manuales necesarios para su implementación. Debe** incluir todas las normas que afecten al proyecto** y las **relativas a seguridad que le afecten según el proyecto planteado**.
 
 ***
