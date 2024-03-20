@@ -12,6 +12,7 @@ Se deberá implementar un sistema controlado por un sistema operativo, libre o p
 * Hyper-V
 * Docker
 * AWS
+* Scripts en PowerShell/Bash
 
 Opcionalmente:
 * Kubernetes
