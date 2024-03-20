@@ -1,4 +1,4 @@
-**Docente: José David Quero Sánchez**
+**Docente:** José David Quero Sánchez
 
 ## Requisitos Básicos
 Se deberá implementar un sistema controlado por un sistema operativo, libre o propietario, que contemple, **como mínimo**, dos perfiles: **usuario** y **administrador**. Además, se deberá contemplar el uso virtualizado del sistema, utilizando mecanismos de virtualización vistos durante el desarrollo del módulo, o bien otros sistemas de virtualización no vistos, que se considerarán como parte de una tarea de investigación. 
