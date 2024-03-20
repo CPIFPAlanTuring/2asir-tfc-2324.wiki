@@ -11,7 +11,8 @@ El objetivo es que los alumnos apliquen los conceptos de gestión de riesgos en 
 
 
 **Requisitos**
-Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar cada uno de los requisitos detallados a continuación.
+Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar cada uno de los requisitos detallados a continuación:
+
 
 ###  Identificación de Activos:
 Enumerar y describir los activos críticos para el proyecto, incluyendo datos, sistemas, hardware, software, personal que lo usa, entre otros.
@@ -49,6 +50,6 @@ Elaborar un plan detallado de respuesta ante incidentes que incluya procedimient
 
 
 Documentación y Reporting:
-Documentación detallada de todas las activos, vuelnerabilidades, riesgos, decisiones, herramientas, configuraciones, procedimientos, guias y manuales necesarios para su implementación.
+Documentación detallada de todas las activos, vuelnerabilidades, riesgos, decisiones, herramientas, configuraciones, procedimientos, guias y manuales necesarios para su implementación. Debe** incluir todas las normas que afecten al proyecto** y las **relativas a seguridad que le afecten según el caso**.
 
 ***
