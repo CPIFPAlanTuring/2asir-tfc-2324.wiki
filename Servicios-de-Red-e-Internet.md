@@ -79,6 +79,8 @@ Instalar y configurar herramientas de reproducción de audio en el cliente.
 
 Instalar y configurar herramientas de gráficas para realizar llamadas de voz o videoconferencias.
 
+***
+
 
 ### Consideraciones Adicionales.
 Seguridad de los servicios de red: incluir medidas de seguridad adicionales, como la encriptación de datos, uso de certificados y configuración de cortafuegos.
