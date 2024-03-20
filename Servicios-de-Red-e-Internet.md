@@ -1,5 +1,6 @@
 # Especificaciones para el Módulo de Servicios de Red e Internet
-**Docente: Sergio Sánchez Martín** https://github.com/CPIFPAlanTuring/2asir-tfc-2324/wiki/_new
+**Docente: Sergio Sánchez Martín** 
+https://github.com/CPIFPAlanTuring/2asir-tfc-2324/wiki/_new
 
 Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar, junto con el servicio de resolución de nombres (DNS) y de configuración automática y dinámica de parámetros de red (DHCP), al menos uno de los siguientes grupos de servicios detallados a continuación:
 
@@ -8,7 +9,7 @@ Con el propósito de realizar el proyecto integrado, se establece la obligatorie
 * DNS, DHCP, servicio de correo.
 * DNS, DHCP y otros servicios.
 
-## **Requisitos**
+## **Especificaciones por servicio**
 ### 1. Servicio de resolución de nombres.
 Elección del DNS:
 Seleccionar un DNS apropiado (por ejemplo, BIND 9).
@@ -27,16 +28,14 @@ Ilustrar los procedimientos y pautas que intervienen en una solicitud de configu
 Instalar y configurar servidores web (por ejemplo, Apache).
 Activación y configuración de módulos, como monitorización del servicio.
 Crear y configurar sitios virtuales.
-Mecanismos de autenticación y control de acceso del servidor.
+Establecer mecanismos de autenticación y control de acceso del servidor.
 Obtener e instalar certificados digitales.
-
 
 ### 4. Servicio de transferencia de archivos:
 Instalar y configurar servidores de transferencia de archivos (por ejemplo, vsftpd o ProFTPd).
 Configurar el acceso anónimo y establecer límites en los distintos modos de acceso.
-Creación de usuarios y grupos para el acceso remoto al servidor, con clientes como FileZilla.
-Comprobación de acceso en modo activo y modo pasivo.
-
+Crear usuarios y grupos para el acceso remoto al servidor, con clientes como FileZilla.
+Comprobar el acceso en modo activo y modo pasivo.
 
 ### 5. Servicio de correo electrónico:
 Instalar y configurar servidores de correo electrónico (por ejemplo, Postfix) como un servicio seguro.
@@ -44,7 +43,6 @@ Crear cuentas de usuario y verificar el acceso de las mismas.
 Instalar servicios para permitir la recogida remota del correo existente en los buzones de usuario (por ejemplo, Dovecot).
 Usar clientes de correo electrónico para enviar y recibir correos.
 Utilizar firma digital y correo cifrado.
-
 
 ### 6. Servicio de audio y video:
 Instalar y configurar servidores de distribución de audio y/o vídeo.
@@ -58,5 +56,5 @@ Seguridad de los servicios de red:
 Incluir medidas de seguridad adicionales, como la encriptación de datos, uso de certificados y configuración de cortafuegos.
 
 
-Documentación y Reporting:
-TODO
+### Documentación y Reporting:
+Documentar detalladamente todos los procedimientos de instalación, configuración y administración de los distintos servicios, así como posibles recomendaciones de uso del servicio.
