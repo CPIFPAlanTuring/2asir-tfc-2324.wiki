@@ -14,7 +14,7 @@ El objetivo es que los alumnos apliquen los conceptos de gestión de riesgos en 
 Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar cada uno de los requisitos detallados a continuación.
 
 ###  Identificación de Activos:
-Enumerar y describir los activos críticos para la empresa, incluyendo datos, sistemas, hardware, software, personal, entre otros.
+Enumerar y describir los activos críticos para el proyecto, incluyendo datos, sistemas, hardware, software, personal que lo usa, entre otros.
 
 
 ### Identificación de Amenazas:
@@ -33,11 +33,7 @@ Calcular el riesgo asociado con cada combinación de amenaza-vulnerabilidad. Uti
 Proponer estrategias y medidas para mitigar o reducir los riesgos identificados. Establecer controles y salvaguardias adecuados.
 
 
-### Plan de Respuesta ante Incidentes:
-Elaborar un plan detallado de respuesta ante incidentes que incluya procedimientos para manejar situaciones de seguridad, notificación de incidentes y acciones correctivas.
-
-
-##3 Implementación del Plan:
+### Implementación del Plan:
 Detallar los pasos para la implementación del plan, incluyendo asignación de responsabilidades, plazos y recursos necesarios.
 
 
@@ -46,6 +42,11 @@ Desarrollar un proceso para monitorear continuamente la efectividad del plan y r
 
 
 ***
+### Plan de Respuesta ante Incidentes:
+Elaborar un plan detallado de respuesta ante incidentes que incluya procedimientos para manejar situaciones de seguridad, notificación de incidentes y acciones correctivas.
+
+***
+
 
 Documentación y Reporting:
 Documentación detallada de todas las activos, vuelnerabilidades, riesgos, decisiones, herramientas, configuraciones, procedimientos, guias y manuales necesarios para su implementación.
