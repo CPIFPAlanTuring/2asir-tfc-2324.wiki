@@ -4,13 +4,13 @@
 
 ***
 
-**Objetivo:**
+## **Objetivo:**
 El objetivo es que los alumnos apliquen los conceptos de gestión de riesgos en el contexto de la seguridad de la información y diseñen un plan integral que aborde los posibles riesgos del proyecto que presenten.
 
 ***
 
 
-**Requisitos**
+## **Requisitos**
 Con el propósito de realizar el proyecto integrado, se establece la obligatoriedad de implementar cada uno de los requisitos detallados a continuación:
 
 
