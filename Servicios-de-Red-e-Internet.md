@@ -13,7 +13,6 @@ Con el propósito de realizar el proyecto integrado, se establece la obligatorie
 ## **Especificaciones por servicio**
 ### 1. Servicio de resolución de nombres.
 Elección del DNS:
-Seleccionar un DNS apropiado (por ejemplo, BIND 9).
 
 Configurar parámetros importantes del DNS, configuraciones de red.
 
