@@ -19,8 +19,6 @@ Registrar nombres correspondientes a una zona nueva, con opciones relativas a se
 
 Configurar servicios jerárquicos de resolución de nombres.
 
-Realizar ajustes de seguridad.
-
 Preparar el servicio para reenviar consultas de recursos externos a otro servidor de nombres y/o para almacenar y distribuir las respuestas procedentes de otros servidores.
 
 
