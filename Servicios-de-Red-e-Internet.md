@@ -12,7 +12,6 @@ Con el propósito de realizar el proyecto integrado, se establece la obligatorie
 
 ## **Especificaciones por servicio**
 ### 1. Servicio de resolución de nombres.
-Elección del DNS:
 
 Configurar parámetros importantes del DNS, configuraciones de red.
 
